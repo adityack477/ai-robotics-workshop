@@ -1,0 +1,15 @@
+# node modules, never commit these
+node_modules/
+
+# environment variables with secrets
+.env
+
+# vite build output
+dist/
+
+# mac system files
+.DS_Store
+
+# editor folders
+.vscode/
+.idea/
